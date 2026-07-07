@@ -1,0 +1,74 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Luckiest+Guy&family=Orbitron:wght@400..900&display=swap');
+
+
+body{
+    background-color: gray ;
+    font-family: orbitron;
+}
+header{
+    display: flex;
+    align-items:center;
+    justify-content: space-between;
+    height: 20px;
+}
+.skills{
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 5px;
+    background-color: lightgray;
+}
+.skills:hover{
+    border: 3px solid white;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 2px 5px 5px;
+}
+img{
+    width: 300px;
+}
+h1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+nav a{
+    text-decoration: none;
+    color: rgb(4, 4, 116);
+    margin-left: 5px;
+}
+nav a:hover{
+    cursor: pointer;
+    color: white;
+}
+#projectDiv{
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+#titleBtn{
+    border-radius: 15px;
+    padding: 10px;
+    transition: .25s;
+}
+#titleBtn:hover{
+    background-color: rgb(173, 233, 169);
+    cursor: pointer;
+    transform: translateY(-5px);
+    box-shadow: 2px 5px 5px;
+}
+
+#projectDetailsDiv{
+    border-radius: 10px;
+    border: 2px solid lightgray;
+    background-color: lightgray;
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 15px;
+}

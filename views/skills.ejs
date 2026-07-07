@@ -1,0 +1,17 @@
+<%- include('./partials/nav') %>
+
+
+    <title><%= title %></title>
+    <h1><%= title %></h1>
+
+    
+    <% skillsArr.forEach(element => { %>
+        <div class="skills">
+        <p><%= element.name %></p>
+        <p><%= element.category %></p>
+        <p><%= element.level %></p>
+        <p><%= element.description %></p>
+    </div>
+        <% }) %>
+</body>
+</html>

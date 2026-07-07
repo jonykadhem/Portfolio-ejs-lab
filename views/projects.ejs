@@ -1,0 +1,19 @@
+<%- include('./partials/nav') %>
+
+
+    <title>Projects</title>
+    <h1>Projects</h1>
+
+    
+    <% projectsArr.forEach((element) => { %>
+        <div id="projectDiv">
+    <a href="/projects/<%= element.id %>">
+        <button id="titleBtn">
+            <%= element.title %>
+        </button>
+    </a>
+</div>
+    <% }) %>
+</html>
+   
+</body>
