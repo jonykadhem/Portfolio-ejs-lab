@@ -114,7 +114,7 @@ const projects = [
   {
     id: 4,
     title: 'AutoGo',
-    image: '/images/screenshot.png',
+    image: '/images/autoGo app.jpeg',
     description: 'A mobile application that helps car owners search for car parts and two trucks',
     technologies: ['Flutter', 'Firebase'],
     features: [
@@ -129,7 +129,9 @@ const projects = [
 /////////////////////////////////////////////////////////////////
 
 app.get('/', (req, res) => {
-    res.render('home.ejs')
+    res.render('home.ejs', {
+        title: 'Home'
+    })
 })
 
 app.get('/skills', (req, res) => {
@@ -141,13 +143,14 @@ app.get('/skills', (req, res) => {
 app.get('/projects', (req, res) => {
     res.render('projects.ejs',{
         projectsArr: projects,
+        title: 'Projects'
     })
 })
 app.get('/projects/:projectId', (req, res) => {
     const projectId = Number(req.params.projectId)
-    
     res.render('projects-show.ejs',{
-       projectArr: projects.filter(project =>projectId === project.id) 
+       projectArr: projects.filter(project =>projectId === project.id),
+       title: projects[projectId -1].title
     })
     })
 
